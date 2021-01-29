@@ -17,5 +17,14 @@
 
 ***
 
+Интерфейс взаимодействия агента и среды:
+1. Используется framework openAI Gym
+2. В шаге среда отдает:
+  * TBD
+3. В шаге агент отдает:
+  * TBD
+
+***
+
 **Что делалось до нас/что можно посмотреть:**
 * [Designing of an intelligent self-adaptive model for supply chain ordering management system](https://github.com/aromanenko/RLIO/blob/master/papers/1-s2.0-S0952197614002188-main.pdf) – моделирование 4-эшелонной сети + Q-learning; Тут все очень тупо, 7 доступных action, 8 возможных состояний, все крайне примитивно.
