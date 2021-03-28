@@ -59,3 +59,14 @@ As mentioned in the introduction we judge the agents’ performance based on the
 * Setup cost
 * Opportunity cost of shortage
 
+* https://poseidon01.ssrn.com/delivery.php?ID=992074118067116084007066073013083102120084005013002000092117068092024114069122104011106062111041056027030024101111092083067069050015071081017116114116108120112126089053011068002095005001097065110125087115100111001008117098076101073111068124065089005&EXT=pdf&INDEX=TRUE
+* https://www.academia.edu/718895/Inventory_management_in_supply_chains_a_reinforcement_learning_approach
+* https://medium.com/streamba-data/reinforcement-learning-in-the-supply-chain-2fd56ab59c2e
+* https://libstore.ugent.be/fulltxt/RUG01/002/790/831/RUG01-002790831_2019_0001_AC.pdf
+* https://link.springer.com/content/pdf/10.1007/s11740-020-01000-8.pdf
+* https://arxiv.org/pdf/2006.04037.pdf
+* https://ewrl.files.wordpress.com/2018/09/ewrl_14_2018_paper_44.pdf
+* http://essay.utwente.nl/85432/1/Geevers_MA_BMS.pdf
+* https://arxiv.org/pdf/2008.06319.pdf
+* https://towardsdatascience.com/deep-reinforcement-learning-for-supply-chain-optimization-3e4d99ad4b58
+* https://web.mst.edu/~gosavia/emj.pdf
