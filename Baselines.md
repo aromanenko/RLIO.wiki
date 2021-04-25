@@ -98,6 +98,7 @@ store_id  product_id first_appeared    last_appeared    sum_reward
 Политика постоянного стока.
 Политика вида (s-1, S), где 1 ≤ S ≤ max_reward
 
+**Усложенный reward:**
 ```
 STORE	ITEM		MAX REWARD		BEST POLICY
 4600	555800		88.38414554905695	(0, 1)
