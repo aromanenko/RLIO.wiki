@@ -25,6 +25,7 @@ TBD
 # 6 - Сравнение
 
 **Важно: в расчетах использовалась функция расчета награды `_dummy_apply_reward_calculation_v2`**
+
 `sales - r * order - k * (demand - sales) - stock * ( (1 - service_level) / (service_level) )`
 
 |STORE ID|PRODUCT ID|1 - reward|2 - max reward|2 - best policy|3 - max reward|3 - best policy|4 - max reward|4 - best policy|5 - max reward|5 - best policy|
